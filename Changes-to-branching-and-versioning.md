@@ -34,10 +34,12 @@ cd apps/hrms
 git fetch upstream version-14:version-14
 git checkout version-14
 cd ../..
-bench update
 ```
 
+And then proceed with the migration with 
+
+`bench --site [sitename] migrate`
+or 
+`bench update`
+
 If you want to use `version-14-hotfix` replace `version-14` with `version-14-hotfix` in the above set of commands.
-
-
-

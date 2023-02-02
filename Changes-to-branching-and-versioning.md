@@ -27,6 +27,8 @@ In order to continue the convention of introducing breaking changes in `develop`
 
 ## Steps to switch to the desired branch from the `develop` branch
 
+### For general users
+
 Execute the following commands from your bench directory (e.g. `frappe-bench`):
 
 ```
@@ -43,3 +45,17 @@ or
 `bench update`
 
 If you want to use `version-14-hotfix` replace `version-14` with `version-14-hotfix` in the above set of commands.
+
+### For Frappe Cloud Users
+
+Public benches are already moved to `version-14`. They will receive an update for the site.
+
+Private bench users can switch to the `version-14` branch from **Bench > Apps**:
+
+- Click on the menu against the Frappe HR app and **Change Branch**. 
+
+  <img width="1440" alt="change-branch" src="https://user-images.githubusercontent.com/24353136/216317357-35fe0082-94ee-42fc-b844-b156457b5e6d.png">
+
+- Select `version-14` and update your bench and sites
+
+  <img width="1440" alt="change-branch-2" src="https://user-images.githubusercontent.com/24353136/216317770-533041bd-5f02-48a2-b478-f1b43709f1ae.png">

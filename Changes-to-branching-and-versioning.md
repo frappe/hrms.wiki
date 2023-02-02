@@ -48,9 +48,10 @@ If you want to use `version-14-hotfix` replace `version-14` with `version-14-hot
 
 ### For Frappe Cloud Users
 
-Public benches are already moved to `version-14`. They will receive an update for the site.
+For all the benches (public/private) using Frappe v14, HR's branch has been changed to `version-14` already. They will receive an update for the site.
 
-Private bench users can switch to the `version-14` branch from **Bench > Apps**:
+Make sure you select `version-14` for new production sites.
+Just for reference, here is how you can switch branch on FC from **Bench > Apps**:
 
 - Click on the menu against the Frappe HR app and **Change Branch**. 
 

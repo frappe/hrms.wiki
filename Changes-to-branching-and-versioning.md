@@ -11,7 +11,7 @@ In order to continue the convention of introducing breaking changes in `develop`
 | version-14      | version-14         |
 | develop         | develop            |
 
-- **If you are on `version-14` of ERPNext**: Some manual intervention will be required to switch HR to the stable branch (steps mentioned below). If you are using Frappe/ERPNext `version-14` and HR's `develop` branch, then a patch will stop your migration and ask you to switch the branch before migrating. 
+- **If you are on `version-14` of ERPNext**: Some manual intervention will be required to switch HR to the stable branch (steps mentioned below). If you are using Frappe/ERPNext v14 and HR's v15(develop), then a patch will stop your migration and ask you to switch the branch before migrating. 
 
 - **If you are on develop branch of ERPNext**: You don't need to do anything.
 
